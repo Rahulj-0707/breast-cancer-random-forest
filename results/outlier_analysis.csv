@@ -1,0 +1,31 @@
+feature,outlier_count,outlier_percentage
+mean radius,14,2.460456942003515
+mean texture,7,1.2302284710017575
+mean perimeter,13,2.2847100175746924
+mean area,25,4.393673110720562
+mean smoothness,6,1.054481546572935
+mean compactness,16,2.8119507908611596
+mean concavity,18,3.163444639718805
+mean concave points,10,1.7574692442882252
+mean symmetry,15,2.6362038664323375
+mean fractal dimension,15,2.6362038664323375
+radius error,38,6.6783831282952555
+texture error,20,3.5149384885764503
+perimeter error,38,6.6783831282952555
+area error,65,11.423550087873462
+smoothness error,30,5.272407732864675
+compactness error,28,4.92091388400703
+concavity error,22,3.8664323374340945
+concave points error,19,3.3391915641476277
+symmetry error,27,4.745166959578207
+fractal dimension error,28,4.92091388400703
+worst radius,17,2.987697715289982
+worst texture,5,0.8787346221441126
+worst perimeter,15,2.6362038664323375
+worst area,35,6.151142355008787
+worst smoothness,7,1.2302284710017575
+worst compactness,16,2.8119507908611596
+worst concavity,12,2.10896309314587
+worst concave points,0,0.0
+worst symmetry,23,4.042179261862917
+worst fractal dimension,24,4.21792618629174
